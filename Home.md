@@ -3,4 +3,4 @@ Welcome to the universalLoRaReceiver wiki!
 
 
 Current consumption measured with µCurrent GOLD
-![](https://github.com/maxholgasson/universalLoRaReceiver/blob/main/oszi.jpg)
+<img src="https://github.com/maxholgasson/universalLoRaReceiver/blob/main/oszi.jpg" width="480">
