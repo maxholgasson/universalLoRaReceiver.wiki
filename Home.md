@@ -20,6 +20,6 @@ measured with µCurrent GOLD
 
 
 # Test circuit:<br>
-SAMD21 breakout board with Crystal ABS07-32.768KHZ-T attached to a RFM95 module. 3V3 Voltage supplied by external power supply.
+SAMD21 breakout board with Crystal ABS07-32.768KHZ-T attached to a RFM95 module. 3V3 Voltage supplied by external power supply. While measuremt the programmer was disconnected.
 
 <img src="https://github.com/maxholgasson/universalLoRaReceiver/blob/main/samd21_adapter_rfm95.jpg" width="">
