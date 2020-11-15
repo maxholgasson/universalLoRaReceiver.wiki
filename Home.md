@@ -1,5 +1,15 @@
 Welcome to the universalLoRaReceiver wiki!
 
+This is a test setting based on the Arduino Zero board definition with modified variant.h/cpp definitions.
+Wiring:
+**DI0** IC pin 29
+**MISO** IC pin 21
+**MOSI** IC pin 19
+**SCK** IC pin 20
+**RFM_RESET** IC pin 14
+**RFM_NSS** IC pin 24
+
+
 Used library: https://github.com/chocotov1/arduino-LoRa/tree/cadmode
 
 Current consumption measured with µCurrent GOLD
