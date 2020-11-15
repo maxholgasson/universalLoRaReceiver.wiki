@@ -12,7 +12,9 @@ This is a test setting based on the Arduino Zero board definition with modified 
 
 Used library: https://github.com/chocotov1/arduino-LoRa/tree/cadmode
 
-Current consumption measured with µCurrent GOLD
+
+# Power consumption<br>
+measured with µCurrent GOLD
 
 <img src="https://github.com/maxholgasson/universalLoRaReceiver/blob/main/oszi.jpg" width="350">
 
