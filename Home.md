@@ -1,6 +1,6 @@
 Welcome to the universalLoRaReceiver wiki!
 
-This is a test setting based on the Arduino Zero board definition with modified variant.h/cpp definitions.
+This is a test setting based on the Arduino Zero board definition with modified variant.h/cpp definitions or Moteino M0 board definiton.
 # Wiring:<br>
 ## Arduino Zero:<br>
 **DI0** IC pin 29<br>
