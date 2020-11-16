@@ -11,13 +11,13 @@ This is a test setting based on the Arduino Zero board definition with modified 
 **RFM_NSS** IC pin 24
 
 ## Moteino M0<br>
-**14** RFM_RESET<br>
-**15** Serial1 TX<br>
-**19** MOSI<br>
-**20** SCK<br>
-**21** MISO<br>
-**24** RFM_NSS<br>
-**29** DI0<br>
+**RFM_RESET** 14<br>
+**Serial1 TX** 15<br>
+**MOSI** 19<br>
+**SCK** 20<br>
+**MISO** 21<br>
+**RFM_NSS** 24<br>
+**DI0** 29<br>
 LoRa.setPins(5, 3, 6); //SAMD21  set CS, reset, IRQ pin<br>
 pinchange_pin = 6;
 
