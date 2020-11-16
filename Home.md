@@ -2,6 +2,7 @@ Welcome to the universalLoRaReceiver wiki!
 
 This is a test setting based on the Arduino Zero board definition with modified variant.h/cpp definitions.
 # Wiring:<br>
+## Arduino Zero:<br>
 **DI0** IC pin 29<br>
 **MISO** IC pin 21<br>
 **MOSI** IC pin 19<br>
@@ -9,12 +10,23 @@ This is a test setting based on the Arduino Zero board definition with modified 
 **RFM_RESET** IC pin 14<br>
 **RFM_NSS** IC pin 24
 
+## Moteino M0<br>
+14 RFM_RESET
+15 Serial1 TX
+19 MOSI
+20 SCK
+21 MISO
+24 RFM_NSS
+29 DI0
+LoRa.setPins(5, 3, 6); //SAMD21  set CS, reset, IRQ pin
+pinchange_pin = 6;
+
 
 Used library: https://github.com/chocotov1/arduino-LoRa/tree/cadmode
 
 
 # Power consumption<br>
-measured with µCurrent GOLD
+measured with µCurrent GOLD and Arduino Zero board definition. Lower power consumption could be reached with Moteino M0 board definition
 
 <img src="https://github.com/maxholgasson/universalLoRaReceiver/blob/main/oszi.jpg" width="350">
 
